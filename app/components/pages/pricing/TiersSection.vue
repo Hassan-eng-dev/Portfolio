@@ -11,7 +11,7 @@ const tiers = computed(() => [
     tagline: t('pricing.tiers.starter.tagline'),
     period: t('pricing.tiers.starter.period'),
     cta: t('pricing.tiers.starter.cta'),
-    price: '1,800',
+    price: '250',
     featured: false,
     includes: [
       t('pricing.tiers.starter.includes.item1'),
@@ -27,7 +27,7 @@ const tiers = computed(() => [
     period: t('pricing.tiers.system.period'),
     cta: t('pricing.tiers.system.cta'),
     featuredLabel: t('pricing.tiers.system.featuredLabel'),
-    price: '4,500',
+    price: '600',
     featured: true,
     includes: [
       t('pricing.tiers.system.includes.item1'),
@@ -43,7 +43,7 @@ const tiers = computed(() => [
     tagline: t('pricing.tiers.partner.tagline'),
     period: t('pricing.tiers.partner.period'),
     cta: t('pricing.tiers.partner.cta'),
-    price: '2,200',
+    price: '400',
     featured: false,
     includes: [
       t('pricing.tiers.partner.includes.item1'),
