@@ -1,4 +1,8 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+// Cloudflare Workers can't run IPX (it needs the native `sharp` module), so
+// on Cloudflare builds images are served as-is instead of resized on request.
+const isCloudflare = (process.env.NITRO_PRESET ?? '').startsWith('cloudflare')
+
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
@@ -24,6 +28,7 @@ export default defineNuxtConfig({
   ],
 
   image: {
+    provider: isCloudflare ? 'none' : undefined,
     // Supabase Storage serves the source project photos; IPX fetches and
     // resizes/re-encodes them on request so cards/thumbnails don't ship
     // full-resolution originals.
