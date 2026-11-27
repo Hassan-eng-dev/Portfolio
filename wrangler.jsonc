@@ -1,0 +1,14 @@
+{
+  // Cloudflare Workers deploy config. Build with NITRO_PRESET=cloudflare_module
+  // so Nuxt writes the worker to .output/server and static files to .output/public.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "portfolio",
+  "main": "./.output/server/index.mjs",
+  "compatibility_date": "2025-07-15",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "binding": "ASSETS",
+    "directory": "./.output/public/"
+  },
+  "observability": { "enabled": true }
+}
