@@ -32,3 +32,6 @@ CLAUDE.md
 .claude
 .claude/
 CLAUDE.local.md
+
+# Old portfolio images for the one-off Supabase import (scripts/old-portfolio)
+old-portfolio-import/

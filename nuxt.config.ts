@@ -20,7 +20,22 @@ export default defineNuxtConfig({
     'motion-v/nuxt',
     '@tresjs/nuxt',
     '@nuxtjs/i18n',
+    '@nuxt/image',
   ],
+
+  image: {
+    // Supabase Storage serves the source project photos; IPX fetches and
+    // resizes/re-encodes them on request so cards/thumbnails don't ship
+    // full-resolution originals.
+    domains: [new URL(process.env.SUPABASE_URL ?? 'https://placeholder.supabase.co').hostname],
+    screens: {
+      xs: 320,
+      sm: 640,
+      md: 768,
+      lg: 1024,
+      xl: 1280,
+    },
+  },
 
   i18n: {
     locales: [
@@ -71,7 +86,18 @@ export default defineNuxtConfig({
     head: {
       titleTemplate: '%s · Hassan Adel',
       meta: [{ name: 'viewport', content: 'width=device-width, initial-scale=1' }],
+      script: [
+        {
+          // Applies the saved/system theme before first paint so there's no
+          // flash of the wrong theme while the app boots and hydrates.
+          children:
+            "try{var t=localStorage.getItem('theme');var d=t==='light'||t==='dark'?t:(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',d);}catch(e){}",
+        },
+      ],
       link: [
+        { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
+        { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico', sizes: 'any' },
+        { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
         { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
         {

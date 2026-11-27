@@ -1,6 +1,8 @@
 <script setup lang="ts">
 const { locale, locales } = useI18n()
 const localeHead = useLocaleHead()
+const { init: initTheme } = useTheme()
+initTheme()
 
 useHead({
   htmlAttrs: computed(() => ({
@@ -17,6 +19,7 @@ useHead({
 
 <template>
   <div>
+    <AppPreloader />
     <NuxtRouteAnnouncer />
     <NuxtLoadingIndicator color="#6d9fd5" />
     <NuxtLayout>

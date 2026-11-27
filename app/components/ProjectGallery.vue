@@ -61,19 +61,24 @@ const activeImage = computed(() =>
         v-for="(image, index) in images"
         :key="image.id"
         type="button"
-        class="group relative overflow-hidden rounded-2xl bg-ink-50"
+        class="group relative overflow-hidden rounded-2xl bg-ink-50 dark:bg-ink-900"
         :aria-label="t('gallery.openImage', { index: index + 1, total: images.length })"
         :whileHover="{ scale: 1.02 }"
         :whilePress="{ scale: 0.98 }"
         :transition="{ type: 'spring', stiffness: 300, damping: 22 }"
         @click="open(index)"
       >
-        <img
+        <AppImage
           :src="image.image_url"
           :alt="image.alt_text ?? ''"
           loading="lazy"
-          class="w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
-        >
+          format="webp"
+          width="640"
+          height="640"
+          sizes="xs:100vw sm:50vw"
+          class="block w-full"
+          img-class="w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+        />
       </motion.button>
     </div>
 
