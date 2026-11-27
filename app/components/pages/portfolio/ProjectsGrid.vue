@@ -6,13 +6,11 @@ defineProps<{
   status: 'idle' | 'pending' | 'success' | 'error'
   error: unknown
   projects: Project[] | null | undefined
-  activeCategory: string | null
 }>()
 
 defineEmits<{ retry: [] }>()
 
 const { t } = useI18n()
-const categoryLabel = useCategoryLabel()
 
 const staggerContainer = {
   hidden: {},
@@ -40,12 +38,11 @@ const staggerItem = {
     </div>
 
     <p v-else-if="!projects?.length" class="rounded-2xl border border-ink-100 bg-ink-50 p-8 text-center text-ink-500 dark:border-ink-800 dark:bg-ink-900/60 dark:text-ink-400">
-      {{ activeCategory ? t('portfolio.emptyInCategory', { category: categoryLabel(activeCategory) }) : t('portfolio.emptyDefault') }}
+      {{ t('portfolio.emptyDefault') }}
     </p>
 
     <motion.div
       v-else
-      :key="activeCategory ?? 'all'"
       class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"
       :variants="staggerContainer"
       initial="hidden"

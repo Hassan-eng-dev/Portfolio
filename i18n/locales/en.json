@@ -44,10 +44,6 @@
     "digital": "Digital",
     "packaging": "Packaging"
   },
-  "categoryFilter": {
-    "ariaLabel": "Filter by category",
-    "allWork": "All work"
-  },
   "projectCard": {
     "viewProject": "View project: {title}"
   },
@@ -223,11 +219,10 @@
     "seoDescription": "Browse Hassan Adel's full collection of published design projects.",
     "eyebrow": "Portfolio",
     "heading": "Selected work",
-    "intro": "Every published project, filterable by category — branding, illustration, print, digital and packaging.",
+    "intro": "Every published project in one place — branding, illustration, print, digital and packaging.",
     "error": "Couldn't load the portfolio right now.",
     "tryAgain": "Try again",
-    "emptyDefault": "No projects found.",
-    "emptyInCategory": "No projects found in \"{category}\"."
+    "emptyDefault": "No projects found."
   },
   "projectDetail": {
     "notFound": "Project not found",

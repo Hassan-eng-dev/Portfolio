@@ -44,10 +44,6 @@
     "digital": "Digital",
     "packaging": "Empaque"
   },
-  "categoryFilter": {
-    "ariaLabel": "Filtrar por categoría",
-    "allWork": "Todos los trabajos"
-  },
   "projectCard": {
     "viewProject": "Ver proyecto: {title}"
   },
@@ -223,11 +219,10 @@
     "seoDescription": "Explora la colección completa de proyectos publicados de Hassan Adel.",
     "eyebrow": "Portafolio",
     "heading": "Trabajo seleccionado",
-    "intro": "Todos los proyectos publicados, filtrables por categoría — branding, ilustración, impresión, digital y empaque.",
+    "intro": "Todos los proyectos publicados en un solo lugar — branding, ilustración, impresión, digital y empaque.",
     "error": "No se pudo cargar el portafolio en este momento.",
     "tryAgain": "Intentar de nuevo",
-    "emptyDefault": "No se encontraron proyectos.",
-    "emptyInCategory": "No se encontraron proyectos en \"{category}\"."
+    "emptyDefault": "No se encontraron proyectos."
   },
   "projectDetail": {
     "notFound": "Proyecto no encontrado",
