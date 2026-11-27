@@ -5,10 +5,10 @@ import { staggerContainer, staggerItem } from '~/utils/motionVariants'
 const { t } = useI18n()
 
 const addOns = computed(() => [
-  { label: t('pricing.addOns.item1.label'), price: '40' },
-  { label: t('pricing.addOns.item2.label'), price: '100' },
-  { label: t('pricing.addOns.item3.label'), price: '70' },
-  { label: t('pricing.addOns.item4.label'), price: '120' },
+  { label: t('pricing.addOns.item1.label'), price: '15' },
+  { label: t('pricing.addOns.item2.label'), price: '40' },
+  { label: t('pricing.addOns.item3.label'), price: '30' },
+  { label: t('pricing.addOns.item4.label'), price: '50' },
 ])
 </script>
 

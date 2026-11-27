@@ -1,0 +1,601 @@
+[
+  {
+    "slug": "fx-start-brand-identity",
+    "title": "FX Start — Brand Identity",
+    "category": "branding",
+    "tags": [
+      "Logo",
+      "Brand identity",
+      "Social media"
+    ],
+    "description": "Brand identity for FX Start, a trading academy: logo, colour palette, typography and stationery, applied across the brand's Facebook page and social templates.",
+    "sortOrder": 0,
+    "images": [
+      {
+        "file": "2024_05_Gold-Silver.jpg",
+        "alt": "FX Start"
+      },
+      {
+        "file": "2024_05_Social.jpg",
+        "alt": "FX Start"
+      }
+    ]
+  },
+  {
+    "slug": "fx-start-social-media",
+    "title": "FX Start — Social Media Content",
+    "category": "digital",
+    "tags": [
+      "Social media",
+      "Finance",
+      "Carousel"
+    ],
+    "description": "Social media content for FX Start: trading education posts, audience-engagement polls, hiring announcements and seasonal greetings, all built on the brand's yellow-and-brown system.",
+    "sortOrder": 1,
+    "images": [
+      {
+        "file": "2024_12_Design-33.jpg",
+        "alt": "Fx Start"
+      },
+      {
+        "file": "2024_12_Design-30.jpg",
+        "alt": "Fx Start"
+      },
+      {
+        "file": "2024_12_Design-29.jpg",
+        "alt": "Fx Start"
+      },
+      {
+        "file": "2024_12_Design-27.jpg",
+        "alt": "Fx Start"
+      },
+      {
+        "file": "2024_12_Design-25.jpg",
+        "alt": "Fx Start"
+      },
+      {
+        "file": "2024_12_Design-9.jpg",
+        "alt": "Fx Start"
+      },
+      {
+        "file": "2024_12_Design-10.jpg",
+        "alt": "Fx Start"
+      },
+      {
+        "file": "2024_05_Design-1-1.jpg",
+        "alt": "FX START"
+      },
+      {
+        "file": "2024_05_start-week-Template.jpg",
+        "alt": "FX START"
+      },
+      {
+        "file": "2024_05_Vacation.jpg",
+        "alt": "FX START"
+      }
+    ]
+  },
+  {
+    "slug": "fx-proo-social-media",
+    "title": "FX Proo — Social Media Content",
+    "category": "digital",
+    "tags": [
+      "Social media",
+      "Finance"
+    ],
+    "description": "A green-and-black social media system for FX Proo, a trading education brand: brand intro, lesson highlights and trading-mindset posts.",
+    "sortOrder": 2,
+    "images": [
+      {
+        "file": "2024_12_Design-10-5.jpg",
+        "alt": "Fx Proo"
+      },
+      {
+        "file": "2024_12_Design-30-1.jpg",
+        "alt": "Fx Proo"
+      },
+      {
+        "file": "2024_12_Design-40.jpg",
+        "alt": "Fx Proo"
+      },
+      {
+        "file": "2024_12_Design-41.jpg",
+        "alt": "Fx Proo"
+      },
+      {
+        "file": "2024_12_Design-7.jpg",
+        "alt": "Fx Proo"
+      },
+      {
+        "file": "2024_12_Design-53.jpg",
+        "alt": "Fx Proo"
+      },
+      {
+        "file": "2024_12_Design-46.jpg",
+        "alt": "Fx Proo"
+      }
+    ]
+  },
+  {
+    "slug": "logo-collection",
+    "title": "Logo Collection",
+    "category": "branding",
+    "tags": [
+      "Logo",
+      "Mockup"
+    ],
+    "description": "A selection of logos designed for agencies and businesses, including M.E.B.I. Company, Mister Nord, SWD Agency, Ibrahim Agency, Magic Agency, CODA, Odin, Mr Apple, Ragnar, Al-Motaheda and a teacher's personal brand.",
+    "sortOrder": 3,
+    "images": [
+      {
+        "file": "2024_04_photo_5_2024-04-13_13-15-53.jpg",
+        "alt": "Odin Agency"
+      },
+      {
+        "file": "2024_04_Picsart_24-04-23_20-56-56-107.jpg",
+        "alt": "M.E.B.I. COMPANY"
+      },
+      {
+        "file": "2024_04_IMG_20240421_145051_826.jpg",
+        "alt": "mister nord"
+      },
+      {
+        "file": "2024_04_IMG_20240420_164757_793.jpg",
+        "alt": "SWD Agency"
+      },
+      {
+        "file": "2024_03_137.jpg",
+        "alt": "IBRAHIM AGENCY"
+      },
+      {
+        "file": "2024_03_Mock-3-1.jpg",
+        "alt": "Magic Agency"
+      },
+      {
+        "file": "2024_03_Logo3.jpg",
+        "alt": "CODA Agency"
+      },
+      {
+        "file": "2024_04_photo_2_2024-04-13_13-15-53.jpg",
+        "alt": "Odin Logo"
+      },
+      {
+        "file": "2024_03_mockup_90_-1.jpg",
+        "alt": "Mr Apple Agency"
+      },
+      {
+        "file": "2024_03_1_9.jpg",
+        "alt": "Ragnar Agency"
+      },
+      {
+        "file": "2024_03_3d_white_wall_background_glass_logo_mockup_template.jpg",
+        "alt": "Teacher Logo"
+      },
+      {
+        "file": "2024_03_mockup_90_.jpg",
+        "alt": "Al-Motaheda Agency"
+      }
+    ]
+  },
+  {
+    "slug": "ragnar-bot-social-campaign",
+    "title": "Ragnar Bot — Social Media Campaign",
+    "category": "digital",
+    "tags": [
+      "Social media",
+      "Campaign",
+      "Carousel"
+    ],
+    "description": "A six-part social media series introducing Ragnar Bot, a Telegram service bot: account creation, top-ups, referrals and withdrawals explained one step per post.",
+    "sortOrder": 4,
+    "images": [
+      {
+        "file": "2024_04_Design-119-1.jpg",
+        "alt": "Ragnar Agency"
+      },
+      {
+        "file": "2024_04_Design-119-2.jpg",
+        "alt": "Ragnar Agency"
+      },
+      {
+        "file": "2024_04_Design-119-3.jpg",
+        "alt": "Ragnar Agency"
+      },
+      {
+        "file": "2024_04_Design-119-4.jpg",
+        "alt": "Ragnar Agency"
+      },
+      {
+        "file": "2024_04_Design-119-5.jpg",
+        "alt": "Ragnar Agency"
+      },
+      {
+        "file": "2024_04_Design-119-6.jpg",
+        "alt": "Ragnar Agency"
+      }
+    ]
+  },
+  {
+    "slug": "ragnar-we-are-in-series",
+    "title": "Ragnar — \"We're In\" City Series",
+    "category": "digital",
+    "tags": [
+      "Social media",
+      "Photo manipulation",
+      "Series"
+    ],
+    "description": "A city-by-city announcement series for Ragnar Robert as the agency expanded to Erbil, Aleppo, Jableh, Salamiah, Abu Dhabi and Damascus.",
+    "sortOrder": 5,
+    "images": [
+      {
+        "file": "2024_02_Design-67.jpg",
+        "alt": "Ragnar Erbil"
+      },
+      {
+        "file": "2024_02_Design-69.jpg",
+        "alt": "Ragnar Aleppo"
+      },
+      {
+        "file": "2024_02_Design-66.jpg",
+        "alt": "Raganar Jableh"
+      },
+      {
+        "file": "2024_02_Design-65.jpg",
+        "alt": "Ragnar Salamiah"
+      },
+      {
+        "file": "2024_02_Design-64.jpg",
+        "alt": "Ragnar Abu Dhabi"
+      },
+      {
+        "file": "2024_02_Design-9.jpg",
+        "alt": "Ragnar Damascus"
+      },
+      {
+        "file": "2024_02_Design-40.jpg",
+        "alt": "Ragnar Erbil"
+      }
+    ]
+  },
+  {
+    "slug": "ragnar-robert-social-media",
+    "title": "Ragnar Robert — Social Media Posts",
+    "category": "digital",
+    "tags": [
+      "Social media",
+      "Photo manipulation"
+    ],
+    "description": "Ongoing social media content for Ragnar Robert: profile visuals, motivational posts, seasonal greetings and hiring announcements.",
+    "sortOrder": 6,
+    "images": [
+      {
+        "file": "2024_03_Design-102.jpg",
+        "alt": "Ragnar Profile Page"
+      },
+      {
+        "file": "2024_04_Design-116.jpg",
+        "alt": "Ragnar Agency"
+      },
+      {
+        "file": "2024_04_Design-122.jpg",
+        "alt": "ragnar agency"
+      },
+      {
+        "file": "2024_03_Design-78.jpg",
+        "alt": "Ragnar Christmas"
+      },
+      {
+        "file": "2024_04_Eid.jpg",
+        "alt": "Eid mubarak"
+      },
+      {
+        "file": "2024_03_Design-117.jpg",
+        "alt": "Be a Hero"
+      },
+      {
+        "file": "2024_03_Design-109.jpg",
+        "alt": "Fly With Your Dreams"
+      },
+      {
+        "file": "2024_03_Design-106-5.jpg",
+        "alt": "Never Stop"
+      },
+      {
+        "file": "2024_02_Design-63.jpg",
+        "alt": "Homs Hiring Ad"
+      }
+    ]
+  },
+  {
+    "slug": "ichancy-social-ads",
+    "title": "iChancy — Social Media Ads",
+    "category": "digital",
+    "tags": [
+      "Social media",
+      "Ads"
+    ],
+    "description": "Premium social ads for iChancy, including the city-letter series for Damascus and Lattakia.",
+    "sortOrder": 7,
+    "images": [
+      {
+        "file": "2024_02_Premium-Design-3.jpg",
+        "alt": "Damascus City"
+      },
+      {
+        "file": "2024_02_Premium-Design-3-1.jpg",
+        "alt": "Lattakia City"
+      },
+      {
+        "file": "2024_02_Design-70.jpg",
+        "alt": "Social Media Ad"
+      },
+      {
+        "file": "2024_04_photo_1_2024-04-13_13-15-53.jpg",
+        "alt": "Magic Agency"
+      }
+    ]
+  },
+  {
+    "slug": "royal-cocktail-social-media",
+    "title": "Royal Cocktail — Social Media",
+    "category": "digital",
+    "tags": [
+      "Social media",
+      "Food & drink"
+    ],
+    "description": "Summer menu posts for Royal Cocktail, a juice and dessert shop, built around bold Arabic typography and fresh product shots.",
+    "sortOrder": 8,
+    "images": [
+      {
+        "file": "2024_05_Design-2.jpg",
+        "alt": "Royal Cocktail"
+      },
+      {
+        "file": "2024_05_Design-1.jpg",
+        "alt": "Royal Cocktail"
+      },
+      {
+        "file": "2024_05_Design-3-1.jpg",
+        "alt": "Royal Cocktail"
+      }
+    ]
+  },
+  {
+    "slug": "al-hasan-shipping-ads",
+    "title": "Al-Hasan International Shipping — Ads",
+    "category": "digital",
+    "tags": [
+      "Social media",
+      "Ads",
+      "Logistics"
+    ],
+    "description": "Social media ads for Al-Hasan International Shipping that turn \"we deliver anywhere\" into striking visual metaphors.",
+    "sortOrder": 9,
+    "images": [
+      {
+        "file": "2024_03_Design-8.jpg",
+        "alt": "Al-Hasan Company"
+      },
+      {
+        "file": "2024_03_Design-5.jpg",
+        "alt": "Al-Hasan Company"
+      },
+      {
+        "file": "2024_03_Design-10.jpg",
+        "alt": "Al-Hasan Company"
+      }
+    ]
+  },
+  {
+    "slug": "mersal-shop-product-visuals",
+    "title": "Mersal Shop — Product Visuals",
+    "category": "digital",
+    "tags": [
+      "E-commerce",
+      "Product",
+      "Watches"
+    ],
+    "description": "Clean, consistent product visuals for Mersal Shop's watch, bracelet and gift-box catalogue, designed for the online store and social feeds.",
+    "sortOrder": 10,
+    "images": [
+      {
+        "file": "2024_04_48.jpg",
+        "alt": "Mersal Shop Watch"
+      },
+      {
+        "file": "2024_04_25.jpg",
+        "alt": "Mersal Shop Watch"
+      },
+      {
+        "file": "2024_04_30.jpg",
+        "alt": "Mersal Shop Watch"
+      },
+      {
+        "file": "2024_04_17.jpg",
+        "alt": "Mersal Shop Watch"
+      },
+      {
+        "file": "2024_04_56.jpg",
+        "alt": "Mersal Shop Watch"
+      },
+      {
+        "file": "2024_04_item-17.jpg",
+        "alt": "Mersal Shop Bracelet"
+      },
+      {
+        "file": "2024_04_item-23.jpg",
+        "alt": "Mersal Shop Bracelet"
+      },
+      {
+        "file": "2024_04_item-2.jpg",
+        "alt": "Mersal Shop Bracelet"
+      },
+      {
+        "file": "2024_04_item-10.jpg",
+        "alt": "Mersal Shop Bracelet"
+      },
+      {
+        "file": "2024_04_2.jpg",
+        "alt": "Mersal Shop Packages"
+      },
+      {
+        "file": "2024_04_1.jpg",
+        "alt": "Mersal Shop Packages"
+      }
+    ]
+  },
+  {
+    "slug": "mersal-shop-banners",
+    "title": "Mersal Shop — Web Banners & Covers",
+    "category": "digital",
+    "tags": [
+      "Banner",
+      "E-commerce",
+      "Seasonal"
+    ],
+    "description": "Website banners, social cover photos and seasonal campaign visuals for Mersal Shop, a luxury watch store.",
+    "sortOrder": 11,
+    "images": [
+      {
+        "file": "2023_12_Christmas.jpg",
+        "alt": "Watch Christmas Ad"
+      },
+      {
+        "file": "2024_03_Social-Poster.jpg",
+        "alt": "Mersal Shop"
+      },
+      {
+        "file": "2024_03_Main-Banner.jpg",
+        "alt": "Mersal Shop"
+      },
+      {
+        "file": "2024_03_Delivery-Banner.jpg",
+        "alt": "Mersal Shop"
+      },
+      {
+        "file": "2024_03_Profile-Cover-2.jpg",
+        "alt": "Mersal Shop"
+      },
+      {
+        "file": "2024_04_Cover-photo-1.jpg",
+        "alt": "Mersal Shop"
+      },
+      {
+        "file": "2024_03_Profile-Cover.jpg",
+        "alt": "Mersal Shop"
+      },
+      {
+        "file": "2024_03_Christmas-Banner.jpg",
+        "alt": "Mersal Shop"
+      },
+      {
+        "file": "2024_03_Christmas-Banner-2.jpg",
+        "alt": "Mersal Shop"
+      }
+    ]
+  },
+  {
+    "slug": "soft-park-website-showcase",
+    "title": "Soft-Park GmbH — Website Showcase",
+    "category": "digital",
+    "tags": [
+      "Web",
+      "Mockup"
+    ],
+    "description": "A multi-device presentation of the website built by the Soft-Park GmbH team.",
+    "sortOrder": 12,
+    "images": [
+      {
+        "file": "2024_01_KBS.jpg",
+        "alt": "Soft-Park GmbH Company"
+      }
+    ]
+  },
+  {
+    "slug": "social-media-ads",
+    "title": "Social Media Ads",
+    "category": "digital",
+    "tags": [
+      "Social media",
+      "Ads"
+    ],
+    "description": "Assorted social media ads and announcements for clients and my own studio: hiring posts, greetings, follow campaigns and service promos.",
+    "sortOrder": 13,
+    "images": [
+      {
+        "file": "2024_01_Design-16.jpg",
+        "alt": "We Are Hiring Ad"
+      },
+      {
+        "file": "2024_02_Design-15.jpg",
+        "alt": "Motivation Ad"
+      },
+      {
+        "file": "2024_04_Love.jpg",
+        "alt": "Eid Mubarak"
+      },
+      {
+        "file": "2024_03_Design-1.jpg",
+        "alt": "Acadimian Agency"
+      },
+      {
+        "file": "2024_01_Design-11.jpg",
+        "alt": "Social Media Ad"
+      },
+      {
+        "file": "2024_03_1.jpg",
+        "alt": "Ibrahim Agency"
+      },
+      {
+        "file": "2024_12_Test.jpg",
+        "alt": "Saboba"
+      }
+    ]
+  },
+  {
+    "slug": "photo-manipulation-ads",
+    "title": "Photo Manipulation & Creative Ads",
+    "category": "illustration",
+    "tags": [
+      "Photo manipulation",
+      "Photoshop",
+      "Ads"
+    ],
+    "description": "Concept ads and photo-manipulation pieces made in Photoshop: KFC, Jeep, a flying Wi-Fi ad, Build Your Nation, World Cup chess, a night camp and more.",
+    "sortOrder": 14,
+    "images": [
+      {
+        "file": "2023_12_Design-22.jpg",
+        "alt": "Flying KFC Ad"
+      },
+      {
+        "file": "2023_12_Design-23.jpg",
+        "alt": "Jeep Car Snow Ad"
+      },
+      {
+        "file": "2023_12_Design-24.jpg",
+        "alt": "Flying Wifi Ad"
+      },
+      {
+        "file": "2023_12_Design-5-1.jpg",
+        "alt": "Nation Ad"
+      },
+      {
+        "file": "2024_02_Design-12.jpg",
+        "alt": "Fifa World Cup"
+      },
+      {
+        "file": "2023_12_Design-20.jpg",
+        "alt": "Night Camp Ad"
+      },
+      {
+        "file": "2024_02_1Design-6.jpg",
+        "alt": "Manipulation Cat Photo"
+      },
+      {
+        "file": "2024_04_received_1632355090850204.jpeg",
+        "alt": "Adobe Photoshop"
+      }
+    ]
+  }
+]
