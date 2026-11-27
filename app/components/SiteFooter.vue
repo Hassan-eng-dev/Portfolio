@@ -99,13 +99,10 @@ function scrollToTop() {
         <div class="col-span-2 sm:col-span-2">
           <NuxtLinkLocale
             to="/"
-            class="group inline-flex items-center gap-2 font-display text-lg font-medium tracking-tight text-ink-900 dark:text-white"
+            class="group inline-flex items-center gap-3 font-display text-lg font-medium tracking-tight text-ink-900 dark:text-white"
           >
-            <span
-              class="inline-flex h-2.5 w-2.5 rounded-full bg-brand-600 shadow-[0_0_0_4px_rgba(37,99,235,0.15)] transition-transform duration-300 group-hover:scale-125"
-              aria-hidden="true"
-            />
-            {{ t('nav.brand') }}
+            <BrandLogo class="h-12 w-auto" />
+            <span class="sr-only">{{ t('nav.brand') }}</span>
           </NuxtLinkLocale>
           <p class="mt-3 max-w-xs text-sm leading-relaxed text-ink-500 dark:text-white/50">
             {{ t('footer.tagline') }}

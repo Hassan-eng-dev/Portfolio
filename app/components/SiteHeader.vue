@@ -47,13 +47,10 @@ watch(
     <div class="mx-auto flex max-w-content items-center justify-between px-6 py-4 sm:px-10">
       <NuxtLinkLocale
         to="/"
-        class="group flex items-center gap-2 font-display text-xl font-medium tracking-tight text-ink-900 dark:text-white"
+        class="group flex items-center gap-3 font-display text-xl font-medium tracking-tight text-ink-900 dark:text-white"
       >
-        <span
-          class="inline-flex h-2.5 w-2.5 rounded-full bg-brand-600 shadow-[0_0_0_4px_rgba(37,99,235,0.15)] transition-transform duration-300 group-hover:scale-125"
-          aria-hidden="true"
-        />
-        {{ t('nav.brand') }}
+        <BrandLogo class="h-11 w-auto transition-transform duration-300 group-hover:scale-105" />
+        <span class="sr-only">{{ t('nav.brand') }}</span>
       </NuxtLinkLocale>
 
       <nav class="hidden items-center gap-1 rounded-full border border-ink-100/80 bg-white/60 p-1 backdrop-blur sm:flex dark:border-ink-800/80 dark:bg-ink-900/60" :aria-label="t('nav.primary')">
